@@ -7,7 +7,7 @@ This module bridges hardware IMU data with the proprietary **MuteMotion Core Eng
 
 * **Target:** Valve Steam Deck (SteamOS)
 * **Status:** Academic Proof-of-Concept
-* **Lead Implementation:** _AstroN0T (astro@n0t.space)
+* **Lead Implementation:** astro@n0t.space
 
 ## Licensing
 * **Shim Layer:** MIT License (Open Source)
